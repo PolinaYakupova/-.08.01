@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТехРегламент Авто — внесение изменений в конструкцию транспортного средства в Братске</title>
+<meta name="description" content="Помогаем пройти экспертизу, подготовить документы и зарегистрировать переоборудование автомобиля в Братске. Более 5 000 зарегистрированных переоборудований.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h4"/></symbol>
+  <symbol id="i-law" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16l1.5 1.5L14 14"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9.5 14.5 12 12l2.5 2.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4M12 4v11M8 11l4 4 4-4"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-consent" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/><path d="m9 10 2 2 4-4"/></symbol>
+</svg>
+
+<div class="top" id="top">
+  <img class="top__photo" src="img/hero.jpg" width="585" height="577" alt="Специалист проверяет автомобиль на подъёмнике">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top"><img src="img/logo.png" width="129" height="65" alt="ТехРегламент Авто"></a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#process">Как мы работаем</a>
+        <a href="#request">Заявка</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Внесение изменений<br>в <span>конструкцию</span><br>транспортного средства</h1>
+      <p class="hero__lead">Помогаем пройти экспертизу, подготовить документы<br>и зарегистрировать переоборудование автомобиля в Братске.</p>
+      <div class="hero__actions">
+        <a class="btn btn--fill" href="#request">Получить консультацию</a>
+        <a class="btn btn--line" href="#services">Наши услуги</a>
+      </div>
+      <p class="hero__stat">Более 5 000 зарегистрированных переоборудований</p>
+    </div>
+  </section>
+
+  <div class="container request-wrap" id="request">
+    <form class="request" action="#" method="post">
+      <h2>Расскажите, что планируете изменить</h2>
+      <div class="form__fields">
+        <input class="field" type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" autocomplete="name" required>
+        <input class="field" type="tel" name="phone" placeholder="Телефон" aria-label="Телефон" autocomplete="tel" inputmode="tel" required>
+        <select class="field field--select" name="type" aria-label="Тип переоборудования" required>
+          <option value="" disabled selected hidden>Тип переоборудования</option>
+          <option>Газобаллонное оборудование</option>
+          <option>Фаркоп</option>
+          <option>Замена двигателя</option>
+          <option>Изменение кузова</option>
+          <option>Другое</option>
+        </select>
+      </div>
+      <label class="consent">
+        <input type="checkbox" required>
+        <svg class="ic"><use href="#i-consent"/></svg>
+        <span>Отправляя заявку, вы соглашаетесь на обработку <b>персональных данных</b></span>
+      </label>
+      <button class="btn btn--fill" type="submit">Отправить заявку</button>
+    </form>
+  </div>
+</div>
+
+<main>
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Помогаем с оформлением<br class="br-m"> переоборудования</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="img/card-1.jpg" alt="">
+          <span class="card__icon"><svg class="ic"><use href="#i-doc"/></svg></span>
+          <h3>Регистрация изменений конструкции ТС</h3>
+          <p>Различные виды<br>переоборудования</p>
+        </article>
+        <article class="card">
+          <img src="img/card-2.jpg" alt="">
+          <span class="card__icon"><svg class="ic"><use href="#i-doc"/></svg></span>
+          <h3>Экспертиза транспортных средств</h3>
+          <p>Техническая оценка<br>и безопасность</p>
+        </article>
+        <article class="card">
+          <img src="img/card-3.jpg" alt="">
+          <span class="card__icon"><svg class="ic"><use href="#i-doc"/></svg></span>
+          <h3>Документы<br>на ввозимые ТС</h3>
+          <p>Подготовка документов<br>для импортных автомобилей</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <picture class="about__photo">
+      <source media="(max-width: 768px)" srcset="img/about-m.jpg">
+      <img src="img/about.jpg" alt="Механик за работой">
+    </picture>
+    <div class="about__body">
+      <div class="about__num">5 000+</div>
+      <h2>Зарегистрировали переоборудование<br>уже более 5 000 раз</h2>
+      <p>Наш <b>опыт и профессиональный</b> подход помогают<br>легально оформить изменения в конструкции ТС.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <ul class="perks">
+      <li class="perk"><svg class="ic"><use href="#i-law"/></svg><span>Гарантия и законность<br>по договору</span></li>
+      <li class="perk"><svg class="ic"><use href="#i-send"/></svg><span>Документы напрямую<br>от нас без посредников</span></li>
+      <li class="perk"><svg class="ic"><use href="#i-down"/></svg><span>Возможно дистанционное<br>оформление</span></li>
+      <li class="perk"><svg class="ic"><use href="#i-wrench"/></svg><span>Все категории ТС,<br>даже сложные виды</span></li>
+    </ul>
+  </div>
+
+  <section class="process" id="process">
+    <div class="container">
+      <h2>Как проходит оформление</h2>
+      <div class="steps">
+        <div class="step"><i>1</i><span>Заявка и<br class="br-d"> консультация</span></div>
+        <span class="steps__line"></span>
+        <div class="step"><i>2</i><span>Предварительная<br class="br-d"> экспертиза</span></div>
+        <span class="steps__line"></span>
+        <div class="step"><i>3</i><span>Подготовка<br class="br-d"> документов</span></div>
+        <span class="steps__line"></span>
+        <div class="step"><i>4</i><span>Проверка и<br class="br-d"> регистрация</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="safety">
+    <picture class="safety__pic">
+      <source media="(max-width: 768px)" srcset="img/safety-m.jpg">
+      <img src="img/safety.jpg" alt="">
+    </picture>
+    <div class="container">
+      <h3>Безопасность колесных ТС -<br>наша главная цель</h3>
+      <p>Проводим техническую экспертизу и контролируем соответствие изменений требованиям безопасности.</p>
+      <h3>Аккредитованная испытательная лаборатория</h3>
+      <p>С результатами наших проверок вы быстро пройдете регистрацию изменений в ГИБДД.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container">
+      <h2>Частые вопросы</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Какие изменения требуют регистрации?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>Регистрации требуют изменения, которые затрагивают конструкцию автомобиля: установка газобаллонного оборудования, замена двигателя, смена типа кузова, установка фаркопа. Точный перечень зависит от конкретной ситуации, его уточнит эксперт.</p>
+        </details>
+        <details>
+          <summary>Какие документы необходимы?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>Обычно нужны паспорт владельца, свидетельство о регистрации ТС и документы на установленные узлы и агрегаты. Полный список назовём после консультации.</p>
+        </details>
+        <details>
+          <summary>Когда стоит обратиться к эксперту?<svg class="ic"><use href="#i-chev"/></svg></summary>
+          <p>Лучше до начала работ: предварительная экспертиза покажет, допустимо ли изменение и что подготовить для регистрации.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="expert">
+    <div class="container">
+      <h2>Разберём вашу ситуацию</h2>
+      <p>Специалист ответит на вопросы<br>и поможет подобрать оптимальное решение.</p>
+      <a class="btn btn--fill" href="#request">Получить консультацию</a>
+      <img class="expert__photo" src="img/expert.jpg" width="333" height="362" alt="Юрий Якупов, эксперт по переоборудованию ТС">
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Планируете переоборудование автомобиля?</h2>
+    <p>Оставьте заявку - мы поможем разобраться в вопросе.</p>
+    <a class="btn" href="#request">Обсудить задачу</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container header__inner">
+    <a class="logo" href="#top"><img src="img/logo.png" width="129" height="65" alt="ТехРегламент Авто"></a>
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#process">Как мы работаем</a>
+      <a href="#request">Заявка</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var burger = document.querySelector('.burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function () {
+    var open = nav.classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('is-open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+  document.querySelector('.request').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = e.target.querySelector('button');
+    btn.textContent = 'Заявка отправлена';
+    btn.disabled = true;
+  });
+})();
+</script>
+</body>
+</html>
